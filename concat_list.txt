@@ -1,0 +1,5 @@
+file 'S01_推开世界的门.mp4'
+file 'S02_雨中回眸.mp4'
+file 'S03_窗外的世界.mp4'
+file 'S04_晨光中的沉思.mp4'
+file 'S05_晨光窗台.mp4'
